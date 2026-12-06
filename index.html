@@ -197,6 +197,8 @@ td.empty{text-align:center;color:var(--muted);padding:24px}
 @media(max-width:700px){
   .topbar{border-radius:22px;width:min(92vw,560px)}
 }
+  /* el buzón del archivo (comentarios.js) con los colores de esta app */
+  #av-buzon{--surface:var(--panel);--ink:var(--text);--ink-soft:var(--muted);--rule:var(--line);--lamp:var(--btn);--lamp-glow:var(--sel);--ground:var(--cell-bg)}
 </style>
 </head>
 <body data-theme="clasico">
@@ -870,5 +872,6 @@ function init(){
 }
 document.addEventListener('DOMContentLoaded',init);
 </script>
+<script src="/comentarios.js" data-pieza="sudoku-maestro" data-modo="app" defer></script>
 </body>
 </html>
