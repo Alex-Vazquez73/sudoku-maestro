@@ -4,6 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sudoku Maestro</title>
+<meta name="description" content="Inventa un tablero nuevo cada vez y comprueba que tenga una sola solución, como debe ser. Tres niveles, notas, puntaje y una cita sobre los números en cada partida.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Sudoku Maestro">
+<meta property="og:description" content="Inventa un tablero nuevo cada vez y comprueba que tenga una sola solución, como debe ser. Tres niveles, notas, puntaje y una cita sobre los números en cada partida.">
+<meta property="og:url" content="https://alex-vazquez73.github.io/sudoku-maestro/">
+<meta property="og:image" content="https://alex-vazquez73.github.io/sudoku-maestro/tarjeta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -197,6 +207,8 @@ td.empty{text-align:center;color:var(--muted);padding:24px}
 @media(max-width:700px){
   .topbar{border-radius:22px;width:min(92vw,560px)}
 }
+  /* regreso al archivo (2026-12-22): en la bienvenida y en el pie */
+  .al-archivo{font-size:15px;display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:4px}
   /* el buzón del archivo (comentarios.js) con los colores de esta app */
   #av-buzon{--surface:var(--panel);--ink:var(--text);--ink-soft:var(--muted);--rule:var(--line);--lamp:var(--btn);--lamp-glow:var(--sel);--ground:var(--cell-bg)}
 </style>
@@ -215,6 +227,7 @@ td.empty{text-align:center;color:var(--muted);padding:24px}
     <datalist id="playersList"></datalist>
     <button id="btnStart" class="primary" disabled>Comenzar a jugar</button>
     <button id="btnContinue" class="ghost hidden"></button>
+    <a class="al-archivo" href="/">&larr; Archivo de Alejandro Vázquez</a>
   </div>
 </div>
 
@@ -269,7 +282,7 @@ td.empty{text-align:center;color:var(--muted);padding:24px}
       </div>
     </aside>
   </main>
-  <footer>Hecho con lógica y ♥ · Tu historial se guarda localmente en este navegador</footer>
+  <footer>Hecho con lógica y ♥ · Tu historial se guarda localmente en este navegador<br><a class="al-archivo" href="/">&larr; Archivo de Alejandro Vázquez</a></footer>
 </div>
 
 <!-- Ajustes -->
